@@ -7,9 +7,9 @@
 </p>
 
 <p align="center" dir="rtl">
-  <a href="https://github.com/farsi-kit/docs/blob/main/content/setup.mdx"><strong>شروع کار</strong></a>
+  <a href="https://farsi-kit-docs.vercel.app/setup"><strong>شروع کار</strong></a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/farsi-kit/docs">مستندات فارسی</a>
+  <a href="https://farsi-kit-docs.vercel.app/">مستندات فارسی</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/farsi-kit/javascript">پکیج جاوااسکریپت</a>
 </p>
